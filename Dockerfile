@@ -31,7 +31,7 @@ RUN commit="$(git rev-parse --short HEAD)" \
         -X 'main.commit=${commit}' \
         " -o /gluetun-entrypoint cmd/gluetun/main.go
 
-FROM ghcr.io/rake-pro/alpine-base:1.0@sha256:d6d12d09e6ff6e94430ac6c4b200a677182249859d5175ad0741038addb63fb0
+FROM ghcr.io/rake-pro/alpine-base:1.0@sha256:8e660bf9e35e5c3804ec5bac269a6cb33450d44c7643f531528fa5e2dc8c87db
 ARG VERSION
 LABEL org.opencontainers.image.source="https://github.com/Rake-Pro/gluetun" \
       org.opencontainers.image.version="${VERSION}" \
