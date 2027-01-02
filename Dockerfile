@@ -11,7 +11,7 @@
 # verbatim, so configuration is unchanged. Runs as root: the VPN tunnel and
 # firewall need NET_ADMIN.
 FROM docker.io/library/golang:1.27.5-alpine3.25 AS build
-ARG VERSION="v3.41.3"
+ARG VERSION="v3.41.4"
 RUN apk add --no-cache git
 WORKDIR /src
 RUN git clone --depth 1 --branch "${VERSION}" https://github.com/qdm12/gluetun.git . \
